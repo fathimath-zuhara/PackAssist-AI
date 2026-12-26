@@ -1,0 +1,50 @@
+
+[
+  {
+    "question": "What products do you offer?",
+    "answer": "We provide a range of food packaging products, such as paper cups, food containers, takeaway boxes, paper bags and disposable tableware. Please confirm specific product availability with the sales team."
+  },
+{
+    "question": "Can I customize packaging with my logo?",
+    "answer": "Custom branding may be available depending on the product and order requirements. Contact the sales team to confirm printing options, minimum quantities and pricing."
+  },
+  {
+    "question": "Can I request a product sample?",
+    "answer": "Sample availability depends on the product and company policy. Please contact the sales team to ask about samples."
+  },
+  {
+    "question": "How long does delivery take?",
+    "answer": "Delivery time depends on the product, order quantity, destination and stock availability. Contact the sales team for an estimated delivery date."
+  },
+  {
+    "question": "What is the minimum order quantity?",
+    "answer": "Minimum order quantities vary by product and customization requirements. Please confirm the minimum quantity with the sales team."
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "Please visit the company's official website to find current customer support contact details."
+  },
+  {
+    "question": "Do you provide eco-friendly packaging?",
+    "answer": "Packaging materials and environmental features vary by product. Please check the relevant product information or contact the sales team for confirmation."
+  },
+  {
+    "question": "Can I track my order?",
+    "answer": "Order tracking depends on the company's ordering process. Contact customer support with your order reference for assistance."
+  },
+  {
+    "question": "How can I make a complaint?",
+    "answer": "Contact customer support and explain the issue. Include your order reference and relevant photos if available."
+  },
+  {
+  "question": "Can I order customized food containers?",
+  "alternate_questions": [
+    "Can I print my company logo on food containers?",
+    "Can I print my company's brand name on food containers?",
+    "I want branded food containers. Is customization possible?",
+    "Can food containers be customized with company branding?"
+  ],
+  "answer": "Customization may be available for selected food containers. Confirm the material, printing options, minimum quantity and price with the sales team."
+}
+]
+  
